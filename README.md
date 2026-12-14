@@ -31,7 +31,7 @@ Based in Bandung, Indonesia 🇮🇩
 [![Frontend](https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,vite&theme=dark)](https://skillicons.dev)
 
 **Database, Infrastructure & QA Tools**  
-[![Infra & QA](https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,postman&theme=dark)](https://skillicons.dev)
+[![Infra & QA](https://skillicons.dev/icons?i=mysql,postgres,playwright,docker,,git,postman&theme=dark)](https://skillicons.dev)
 
 ---
 
