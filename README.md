@@ -1,22 +1,53 @@
-# Helloo Everyone 👋
-<a href="https://roadmap.sh"><img src="https://roadmap.sh/card/wide/66cef94286ab8b2c174c9b22?variant=dark" alt="roadmap.sh"/></a>
-<p>
-<a href="https://visitcount.itsvg.in">
-  <img src="https://visitcount.itsvg.in/api?id=ranzz&label=README&color=5&icon=6&pretty=false" />
-</a>
+<div align="center">
 
+# Randi Zakaria Putra
+**Full-Stack & Backend Engineer • QA Automation**
 
-<!--
-**rzranz/rzranz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building scalable microservices, interactive web applications, and automated testing workflows.  
+Based in Bandung, Indonesia 🇮🇩
 
-Here are some ideas to get you started:
+[![Portfolio](https://img.shields.io/badge/Portfolio-randizp.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://randizp.my.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-randizakariaputra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/randizakariaputra)
+[![GitHub](https://img.shields.io/badge/GitHub-@rzranz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rzranz)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### About Me
+
+- **Full-Stack & Backend Development:** Experienced in architecting RESTful APIs, microservices, payment integrations, and Linux VPS deployments using **PHP (Laravel)** as a primary stack alongside **Vue.js / Nuxt** and **TypeScript**.
+- **Multi-Language Working Experience:** Hands-on experience building financial trackers and enterprise services with **Go**, **Java (Spring Boot)**, and **Python**.
+- **Quality Assurance & Automation:** Developing terminal-based testing orchestrators, end-to-end browser automation, API validation suites, and Core Web Vitals profiling tools.
+
+---
+
+### Tech Stack
+
+**Core & Backend**  
+[![Core Backend](https://skillicons.dev/icons?i=php,laravel,go,java,spring,python&theme=dark)](https://skillicons.dev)
+
+**Frontend & UI**  
+[![Frontend](https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,vite&theme=dark)](https://skillicons.dev)
+
+**Database, Infrastructure & QA Tools**  
+[![Infra & QA](https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,postman&theme=dark)](https://skillicons.dev)
+
+---
+
+### Featured Systems & Repositories
+
+| Project | Role & Architecture | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **iC GameZ Platform** | Gamified coding education platform built on microservices architecture with interactive lessons, XP system, and leaderboards. | `Laravel` `Vue 3` `TypeScript` `Microservices` | [Organization](https://github.com/icraftds) • [Frontend](https://github.com/icraftds/ic-gamez-fe) • [Backend](https://github.com/icraftds/ic-gamez-be) |
+| **QA-TUI-Orchestrator** | Python-based Terminal UI orchestrator for automated web reconnaissance, manual bug recording, Excel reporting, and automated test synthesis. | `Python` `Playwright` `TUI` `Automation` | [Repository](https://github.com/rzranz/QA-TUI-Orchestrator) |
+| **Sistem Informasi Kehutanan (Dishut Jabar)** | Backend microservices engineering across 5 core modules: RBAC, GIS spatial data, Monitoring, Investment, and Donation services. | `Laravel` `PostgreSQL` `PostGIS` `REST API` | [Organization](https://github.com/Dishut-TA) |
+
+---
+
+### Engineering Focus
+
+```text
+├── Backend Architecture  ──▶ Modular Services, RBAC, Payment Webhooks & Spatial APIs
+├── Frontend Engineering  ──▶ Reactive SPA/SSR with Vue 3, Nuxt & TypeScript
+└── Quality Engineering   ──▶ Automated E2E Testing, API Contracts & Performance Profiling
