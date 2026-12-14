@@ -1,7 +1,7 @@
 <div align="center">
 
 # Randi Zakaria Putra
-**Full-Stack & Backend Engineer • QA Automation**
+**Full-Stack & Backend Engineer • QA **
 
 Building scalable microservices, interactive web applications, and automated testing workflows.  
 Based in Bandung, Indonesia 🇮🇩
@@ -16,9 +16,9 @@ Based in Bandung, Indonesia 🇮🇩
 
 ### About Me
 
-- **Full-Stack & Backend Development:** Experienced in architecting RESTful APIs, microservices, payment integrations, and Linux VPS deployments using **PHP (Laravel)** as a primary stack alongside **Vue.js / Nuxt** and **TypeScript**.
+- **Full-Stack & Backend Development:** Experienced in architecting RESTful APIs, microservices, payment integrations, and VPS deployments using **PHP (Laravel)** as a primary stack alongside **Vue.js / Nuxt** and **TypeScript**.
 - **Multi-Language Working Experience:** Hands-on experience building financial trackers and enterprise services with **Go**, **Java (Spring Boot)**, and **Python**.
-- **Quality Assurance & Automation:** Developing terminal-based testing orchestrators, end-to-end browser automation, API validation suites, and Core Web Vitals profiling tools.
+- **Quality Assurance & Automation:** Developing terminal-based testing orchestrators, end-to-end browser automation with **Playwright**, API validation suites, and Core Web Vitals profiling tools.
 
 ---
 
@@ -30,8 +30,9 @@ Based in Bandung, Indonesia 🇮🇩
 **Frontend & UI**  
 [![Frontend](https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,tailwind,vite&theme=dark)](https://skillicons.dev)
 
-**Database, Infrastructure & QA Tools**  
-[![Infra & QA](https://skillicons.dev/icons?i=mysql,postgres,playwright,docker,,git,postman&theme=dark)](https://skillicons.dev)
+**Database, DevOps & QA Tools**  
+[![Database & QA](https://skillicons.dev/icons?i=mysql,postgres,docker,git,postman&theme=dark)](https://skillicons.dev)  
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ---
 
@@ -48,6 +49,6 @@ Based in Bandung, Indonesia 🇮🇩
 ### Engineering Focus
 
 ```text
-├── Backend Architecture  ──▶ Modular Services, RBAC, Payment Webhooks & Spatial APIs
+├── Backend Architecture  ──▶ Modular Services, RBAC, Payment Webhooks & Spatial APIs, Microservices, Monolith
 ├── Frontend Engineering  ──▶ Reactive SPA/SSR with Vue 3, Nuxt & TypeScript
-└── Quality Engineering   ──▶ Automated E2E Testing, API Contracts & Performance Profiling
+└── Quality Engineering   ──▶ Automated E2E Testing (Playwright), API Contracts & Profiling
