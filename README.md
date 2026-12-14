@@ -1,7 +1,7 @@
 <div align="center">
 
 # Randi Zakaria Putra
-**Full-Stack & Backend Engineer • QA **
+## Full-Stack & Backend Engineer • QA
 
 Building scalable microservices, interactive web applications, and automated testing workflows.  
 Based in Bandung, Indonesia 🇮🇩
